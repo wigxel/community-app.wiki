@@ -15,3 +15,27 @@ Basically some information from the users.
 
 ## Catalog for Profiles
 1. We want to see a list of profiles on the platform
+
+# Interfaces
+```ts
+interface AuthUser { 
+  identifier: "email" | "phone" | "uid"
+  password: string;
+}
+
+interface Profile { 
+  firstName: string;
+  lastName: string;
+  profileImage: string;
+  email: string;
+  phoneNumbers: string[]
+  username: string;
+  title: Title['id']
+}
+
+interface Title {
+  id: string;
+  name: string // e.g Software Engineer, Student
+  role: Role['id']
+}
+```
