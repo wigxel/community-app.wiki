@@ -1,7 +1,7 @@
 # Features
 1. -[ ] Authentication with Clerk - Pope
 2. -[ ] Profile Onboarding - Open PR
-3. -[ ] Catalog for Profiles - Joseph & Queen — 50%
+3. -[x] Catalog for Profiles - Joseph & Queen
 4. -[x] Convex Integrating - Prudent
 5. -[x] Simple Searching Feature for Profile
 6. -[ ] Sorting & Filters - De-prioritize
