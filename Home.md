@@ -6,7 +6,7 @@
 5. -[x] Simple Searching Feature for Profile
 6. -[ ] Sorting & Filters - De-prioritize
 7. -[ ] User Profile Page - Queen & Joseph
-8. -[ ] User Dashboard - Pope
+8. -[ ] User Dashboard - Anderson
 
 ## Auth with Clerk
 We want anyone to signup and login using Clerk. That includes session management.
