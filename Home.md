@@ -1,12 +1,12 @@
 # Features
-1. Authentication with Clerk - Prudent & Jeremiah 0%
-2. Profile Onboarding - Emmanuel & Dominion 0%
-3. Catalog for Profiles - Joseph & Queen — 50%
-4. Convex Integrating - Prudent - 100% ✅
-5. Simple Searching Feature for Profile - 
-6. Sorting & Filters
-7. User Profile Page
-8. User Dashboard
+1. -[ ] Authentication with Clerk - Pope
+2. -[ ] Profile Onboarding - Open PR
+3. -[ ] Catalog for Profiles - Joseph & Queen — 50%
+4. -[x] Convex Integrating - Prudent
+5. -[x] Simple Searching Feature for Profile
+6. -[ ] Sorting & Filters - De-prioritize
+7. -[ ] User Profile Page - Queen & Joseph
+8. -[ ] User Dashboard - Pope
 
 ## Auth with Clerk
 We want anyone to signup and login using Clerk. That includes session management.
