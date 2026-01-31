@@ -51,7 +51,7 @@ interface Project {
   timeline: [Date, Date] // Tuple
   description: string // max 500 chars
   media: Media[]
-  link?: [] // Product
+  link?: string[] // Product
 }
 
 interface Media {
