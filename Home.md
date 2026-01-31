@@ -34,7 +34,9 @@ interface Profile {
   profileImage: string;
   email: string;
   phoneNumbers: string[]
-  username: string;
+  interests: Interest[]
+  username: string; 
+  shortBio: string; // 255 words max
   title: Title['id']
 }
 
@@ -42,5 +44,36 @@ interface Title {
   id: string;
   name: string // e.g Software Engineer, Student
   role: Role['id']
+}
+
+interface Project {
+  title: string;
+  timeline: [Date, Date] // Tuple
+  description: string // max 500 chars
+  media: Media[]
+  link?: [] // Product
+}
+
+interface Media {
+  type: "photo" | "video" | "pdf",
+  metadata: {} // Arbitrary
+}
+
+interface Preferences {
+  kind: "interests",
+  value: string // "AI/ML", "Creative Coding", "Math" etc.
+}
+
+interface Interest extends String {}
+const interests: Interest[] = ["volleyball", "gaming", "AI/ML"];
+
+interface WorkExperience {
+  logo: string;
+  companyName: string;
+  location: "remote" | "hybrid" | "onsite"
+  type: "contract" | "full-time"
+  timeline: [Date, Date] // Tuple
+  description: string // max 500 chars
+  position: string // Frontend Engineer
 }
 ```
